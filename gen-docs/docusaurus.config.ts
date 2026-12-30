@@ -159,6 +159,10 @@ const config: Config = {
               label: 'GitHub',
               href: 'https://github.com/Project516/seearr',
             },
+            {
+              label: 'project516.dev',
+              href: 'https://project516.dev/',
+            },
           ],
         },
       ],
